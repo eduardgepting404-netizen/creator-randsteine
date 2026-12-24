@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24",
+  "packs": [
+    {
+      "id": "steampunk",
+      "name": "Steampunk",
+      "preview": "packs/steampunk/preview.png",
+      "files": {
+        "border.edge_t": "packs/steampunk/01_Kante_Oben.png",
+        "border.edge_b": "packs/steampunk/02_Kante_Unten.png",
+        "border.edge_l": "packs/steampunk/03_Kante_Links.png",
+        "border.edge_r": "packs/steampunk/04_Kante_Rechts.png",
+        "border.corner_tl": "packs/steampunk/05_Aussenecke_Oben_Links.png",
+        "border.corner_tr": "packs/steampunk/06_Aussenecke_Oben_Rechts.png",
+        "border.corner_bl": "packs/steampunk/07_Aussenecke_Unten_Links.png",
+        "border.corner_br": "packs/steampunk/08_Aussenecke_Unten_Rechts.png",
+        "border.inner_tl": "packs/steampunk/09_Innenecke_Oben_Links.png",
+        "border.inner_tr": "packs/steampunk/10_Innenecke_Oben_Rechts.png",
+        "border.inner_bl": "packs/steampunk/11_Innenecke_Unten_Links.png",
+        "border.inner_br": "packs/steampunk/12_Innenecke_Unten_Rechts.png",
+        "border.endcap": "packs/steampunk/13_Endkappe.png",
+        "border.tee": "packs/steampunk/14_T_Stueck.png",
+        "border.cross": "packs/steampunk/15_Kreuzung.png",
+        "border.stone": "packs/steampunk/16_Einzel_Randstein.png"
+      }
+    },
+    {
+      "id": "candy",
+      "name": "Candy",
+      "preview": "packs/candy/preview.png",
+      "files": {
+        "border.edge_t": "packs/candy/01_Kante_Oben.png",
+        "border.edge_b": "packs/candy/02_Kante_Unten.png",
+        "border.edge_l": "packs/candy/03_Kante_Links.png",
+        "border.edge_r": "packs/candy/04_Kante_Rechts.png",
+        "border.corner_tl": "packs/candy/05_Aussenecke_Oben_Links.png",
+        "border.corner_tr": "packs/candy/06_Aussenecke_Oben_Rechts.png",
+        "border.corner_bl": "packs/candy/07_Aussenecke_Unten_Links.png",
+        "border.corner_br": "packs/candy/08_Aussenecke_Unten_Rechts.png",
+        "border.inner_tl": "packs/candy/09_Innenecke_Oben_Links.png",
+        "border.inner_tr": "packs/candy/10_Innenecke_Oben_Rechts.png",
+        "border.inner_bl": "packs/candy/11_Innenecke_Unten_Links.png",
+        "border.inner_br": "packs/candy/12_Innenecke_Unten_Rechts.png",
+        "border.endcap": "packs/candy/13_Endkappe.png",
+        "border.tee": "packs/candy/14_T_Stueck.png",
+        "border.cross": "packs/candy/15_Kreuzung.png",
+        "border.stone": "packs/candy/16_Einzel_Randstein.png"
+      }
+    },
+    {
+      "id": "aegypten",
+      "name": "Ägypten",
+      "preview": "packs/aegypten/preview.png",
+      "files": {
+        "border.edge_t": "packs/aegypten/01_Kante_Oben.png",
+        "border.edge_b": "packs/aegypten/02_Kante_Unten.png",
+        "border.edge_l": "packs/aegypten/03_Kante_Links.png",
+        "border.edge_r": "packs/aegypten/04_Kante_Rechts.png",
+        "border.corner_tl": "packs/aegypten/05_Aussenecke_Oben_Links.png",
+        "border.corner_tr": "packs/aegypten/06_Aussenecke_Oben_Rechts.png",
+        "border.corner_bl": "packs/aegypten/07_Aussenecke_Unten_Links.png",
+        "border.corner_br": "packs/aegypten/08_Aussenecke_Unten_Rechts.png",
+        "border.inner_tl": "packs/aegypten/09_Innenecke_Oben_Links.png",
+        "border.inner_tr": "packs/aegypten/10_Innenecke_Oben_Rechts.png",
+        "border.inner_bl": "packs/aegypten/11_Innenecke_Unten_Links.png",
+        "border.inner_br": "packs/aegypten/12_Innenecke_Unten_Rechts.png",
+        "border.endcap": "packs/aegypten/13_Endkappe.png",
+        "border.tee": "packs/aegypten/14_T_Stueck.png",
+        "border.cross": "packs/aegypten/15_Kreuzung.png",
+        "border.stone": "packs/aegypten/16_Einzel_Randstein.png"
+      }
+    },
+    {
+      "id": "eis",
+      "name": "Eis",
+      "preview": "packs/eis/preview.png",
+      "files": {
+        "border.edge_t": "packs/eis/01_Kante_Oben.png",
+        "border.edge_b": "packs/eis/02_Kante_Unten.png",
+        "border.edge_l": "packs/eis/03_Kante_Links.png",
+        "border.edge_r": "packs/eis/04_Kante_Rechts.png",
+        "border.corner_tl": "packs/eis/05_Aussenecke_Oben_Links.png",
+        "border.corner_tr": "packs/eis/06_Aussenecke_Oben_Rechts.png",
+        "border.corner_bl": "packs/eis/07_Aussenecke_Unten_Links.png",
+        "border.corner_br": "packs/eis/08_Aussenecke_Unten_Rechts.png",
+        "border.inner_tl": "packs/eis/09_Innenecke_Oben_Links.png",
+        "border.inner_tr": "packs/eis/10_Innenecke_Oben_Rechts.png",
+        "border.inner_bl": "packs/eis/11_Innenecke_Unten_Links.png",
+        "border.inner_br": "packs/eis/12_Innenecke_Unten_Rechts.png",
+        "border.endcap": "packs/eis/13_Endkappe.png",
+        "border.tee": "packs/eis/14_T_Stueck.png",
+        "border.cross": "packs/eis/15_Kreuzung.png",
+        "border.stone": "packs/eis/16_Einzel_Randstein.png"
+      }
+    }
+  ]
+}
