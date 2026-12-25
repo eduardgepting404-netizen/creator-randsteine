@@ -1,9 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "id": "piratenbucht",
   "name": "Piratenbucht",
-  "subtitle": "Piraten, Schätze & Südsee · 6 Steine, Booster, Hindernisse, 16 Randsteine, Papagei + 9 Jubel-Frames & 8 HD-Hintergründe",
+  "subtitle": "Piraten, Schätze & Südsee · 6 Steine, Booster, Hindernisse, 16 Randsteine, animierter Pirat (Ruhe + Jubel), 6 Holz-Buttons & 8 HD-Hintergründe",
   "preview": "preview.webp",
+  "fps": 7,
   "slots": {
     "piece.fire": "assets/piece_fire.webp",
     "piece.water": "assets/piece_water.webp",
@@ -44,7 +45,13 @@
     "bg.obs": "assets/bg_night.webp",
     "deco.mascot": "assets/deco_mascot.webp",
     "deco.isle": "assets/deco_isle.webp",
-    "btn.play": "assets/btn_play.webp"
+    "btn.play": "assets/btn_play.webp",
+    "btn.back": "assets/btn_back.webp",
+    "btn.help": "assets/btn_help.webp",
+    "btn.sound": "assets/btn_sound.webp",
+    "ui.moves": "assets/ui_hud_box.webp",
+    "ui.goals": "assets/ui_hud_box.webp",
+    "ui.kettle": "assets/ui_hud_box.webp"
   },
   "extraAssets": {
     "bg_dusk": "assets/bg_dusk.webp",
@@ -55,8 +62,25 @@
     "tile_mossy": "assets/tile_mossy.webp",
     "deco_isle2": "assets/deco_isle2.webp",
     "fx_explosion": "assets/fx_explosion.webp",
-    "ui_hud_box": "assets/ui_hud_box.webp"
+    "ui_hud_box": "assets/ui_hud_box.webp",
+    "btn_wide_back": "assets/btn_wide_back.webp",
+    "btn_wide_sound": "assets/btn_wide_sound.webp",
+    "btn_wide_help": "assets/btn_wide_help.webp"
   },
+  "idleFrames": [
+    "idle/idle_0.webp",
+    "idle/idle_1.webp",
+    "idle/idle_2.webp",
+    "idle/idle_3.webp",
+    "idle/idle_4.webp",
+    "idle/idle_5.webp",
+    "idle/idle_6.webp",
+    "idle/idle_7.webp",
+    "idle/idle_8.webp",
+    "idle/idle_9.webp",
+    "idle/idle_10.webp",
+    "idle/idle_11.webp"
+  ],
   "joyFrames": [
     "joy/joy_0.webp",
     "joy/joy_1.webp",
@@ -66,14 +90,17 @@
     "joy/joy_5.webp",
     "joy/joy_6.webp",
     "joy/joy_7.webp",
-    "joy/joy_8.webp"
+    "joy/joy_8.webp",
+    "joy/joy_9.webp",
+    "joy/joy_10.webp",
+    "joy/joy_11.webp"
   ],
   "hudStyle": {
     "bgImage": "assets/ui_hud_box.webp",
     "bgColor": "#4a2c16",
-    "bgOpacity": 0.9,
+    "bgOpacity": 0,
     "borderColor": "#d4a44c",
-    "borderWidth": 2,
+    "borderWidth": 0,
     "borderRadius": 12,
     "textColor": "#fff3d1"
   }
