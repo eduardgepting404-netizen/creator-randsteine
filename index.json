@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "packs": [
     {
       "id": "steampunk",
@@ -92,6 +92,29 @@
         "border.tee": "packs/eis/14_T_Stueck.png",
         "border.cross": "packs/eis/15_Kreuzung.png",
         "border.stone": "packs/eis/16_Einzel_Randstein.png"
+      }
+    },
+    {
+      "id": "piraten",
+      "name": "Piraten",
+      "preview": "packs/piraten/preview.png",
+      "files": {
+        "border.edge_t": "packs/piraten/01_Kante_Oben.png",
+        "border.edge_b": "packs/piraten/02_Kante_Unten.png",
+        "border.edge_l": "packs/piraten/03_Kante_Links.png",
+        "border.edge_r": "packs/piraten/04_Kante_Rechts.png",
+        "border.corner_tl": "packs/piraten/05_Aussenecke_Oben_Links.png",
+        "border.corner_tr": "packs/piraten/06_Aussenecke_Oben_Rechts.png",
+        "border.corner_bl": "packs/piraten/07_Aussenecke_Unten_Links.png",
+        "border.corner_br": "packs/piraten/08_Aussenecke_Unten_Rechts.png",
+        "border.inner_tl": "packs/piraten/09_Innenecke_Oben_Links.png",
+        "border.inner_tr": "packs/piraten/10_Innenecke_Oben_Rechts.png",
+        "border.inner_bl": "packs/piraten/11_Innenecke_Unten_Links.png",
+        "border.inner_br": "packs/piraten/12_Innenecke_Unten_Rechts.png",
+        "border.endcap": "packs/piraten/13_Endkappe.png",
+        "border.tee": "packs/piraten/14_T_Stueck.png",
+        "border.cross": "packs/piraten/15_Kreuzung.png",
+        "border.stone": "packs/piraten/16_Einzel_Randstein.png"
       }
     }
   ]

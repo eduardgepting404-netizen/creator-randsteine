@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25",
+  "themes": [
+    {
+      "id": "piratenbucht",
+      "name": "Piratenbucht",
+      "subtitle": "Piraten, Schätze & Südsee · 6 Steine, Booster, Hindernisse, 16 Randsteine, Papagei + 9 Jubel-Frames & 8 HD-Hintergründe",
+      "preview": "themes/piratenbucht/preview.webp",
+      "manifest": "themes/piratenbucht/theme.json",
+      "slotCount": 40,
+      "joyCount": 9
+    }
+  ]
+}
